@@ -1,4 +1,4 @@
 - ez a plugin csatlakozáskor kiírja a játékos client brand-jét
-<img width="366" height="74" alt="Képernyőkép 2026-12-19 215124" src="https://github.com/user-attachments/assets/e6e366fe-2ba4-41f4-9339-eb9445ab6897" />
+<img width="413" height="75" alt="image" src="https://github.com/user-attachments/assets/7dfcdca5-325b-4241-a904-8c0cd3acafe0" />
 
 - ha valószínűleg spoofolt akkor kiírja
